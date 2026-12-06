@@ -1,0 +1,9 @@
+graph
+dist/
+third_party/
+*.o
+*.png
+!docs/*.png
+build*/
+out/
+.vs/
